@@ -24,7 +24,7 @@
     <text x="42" y="244" class="accent" font-size="12">03 / PINNED REPOSITORY</text>
     <text x="42" y="273" class="white title">cosmeta</text>
     <text x="42" y="298" class="muted body">An E-Novel Platform made in flask with admin panel and Discord Auth</text>
-    <text x="42" y="334" class="accent tag">HTML  ·  ★ 0</text>
+    <text x="42" y="334" class="accent tag">CSS  ·  ★ 0</text>
     <text x="465" y="334" text-anchor="end" class="muted tiny">PINNED</text>
     
     <rect class="card" x="510" y="215" width="470" height="140" rx="5"/>
